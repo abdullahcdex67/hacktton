@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Profile | Saaf Pakistan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><div><b>Saaf Pakistan</b><a href="index.html">Home</a><a href="report.html">Report</a><a href="masle.html">Issues</a><a href="hifazat.html">Safety</a><a href="about.html">About</a><a class="me" hidden href="profile.html" aria-current=page>Profile</a><a class="adm" hidden href="admin.html">Admin</a><a id="auth" href="login.html">Login</a></div></nav>
+<main class="wrap">
+<section><h2>My profile</h2><p id="msg" role="status"></p>
+<p class="warn" id="need" hidden>Please <a href="login.html?next=profile.html">log in</a> to see your profile.</p>
+<div id="profile" hidden>
+ <div class="split">
+  <form id="pf">
+   <label>Name<input name="name" maxlength="50" autocomplete="name" placeholder="Your name"></label>
+   <button class="btn">Save name</button>
+  </form>
+  <div class="card account"><p><b>Email</b><span id="p-email"></span></p><p><b>Member since</b><span id="p-since"></span></p><button type="button" class="link" id="p-reset">Send password reset email</button></div>
+ </div>
+ <section><h2>My reports</h2><div id="my-stats" class="stats"></div><div id="mine"></div></section>
+</div></section>
+</main>
+<footer>Saaf Pakistan · Demo. Reports and photos are visible to people using the site. Don't include home addresses or photos showing faces.</footer>
+<script type="module" src="script.js"></script>
+</body>
+</html>

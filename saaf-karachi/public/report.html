@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Report | Saaf Pakistan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><div><b>Saaf Pakistan</b><a href="index.html">Home</a><a href="report.html" aria-current=page>Report</a><a href="masle.html">Issues</a><a href="hifazat.html">Safety</a><a href="about.html">About</a><a class="me" hidden href="profile.html">Profile</a><a class="adm" hidden href="admin.html">Admin</a><a id="auth" href="login.html">Login</a></div></nav>
+<main class="wrap">
+<section id="report"><h2>New problem</h2>
+<p class="warn" id="need" hidden>Please <a href="login.html?next=report.html">log in</a> to send a report.</p>
+<div class="split">
+ <form id="f">
+  <label>Problem<select name="type"><option>Standing water</option><option>Blocked sewer</option><option>Broken pipe</option><option>Open manhole</option><option>No water supply</option></select></label>
+  <label>Area and street<input name="area" required maxlength="80" placeholder="e.g. Block 4, opposite the mosque"></label>
+  <label>Details<textarea name="note" rows="2" maxlength="200"></textarea></label>
+  <label>Photo (optional)<input type="file" name="photo" accept="image/*"></label>
+  <button class="btn">Send report</button> <span id="ok" role="status"></span>
+ </form>
+ <div class="photo"><svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="260" fill="#cfe1e3"/><rect y="170" width="400" height="90" fill="#1d5d6b"/><rect x="150" y="50" width="100" height="160" rx="14" fill="#222"/><rect x="158" y="62" width="84" height="120" fill="#9cc7c7"/><circle cx="200" cy="196" r="7" fill="#fff"/><path fill="#c62828" d="M200 85a24 24 0 0124 24c0 18-24 45-24 45s-24-27-24-45a24 24 0 0124-24z"/><circle cx="200" cy="109" r="8" fill="#fff"/></svg><img src="report.jpg" alt="Taking a photo of a problem with a phone" onerror="this.remove()"></div>
+</div></section>
+
+</main>
+<footer>Saaf Pakistan · Demo. Reports and photos are visible to people using the site. Don't include home addresses or photos showing faces.</footer>
+<script type="module" src="script.js"></script>
+</body>
+</html>

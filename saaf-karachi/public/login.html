@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Login | Saaf Pakistan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="login.css">
+</head>
+<body class="auth">
+<nav><div><b>Saaf Pakistan</b><a href="index.html">Home</a><a href="report.html">Report</a><a href="masle.html">Issues</a><a href="hifazat.html">Safety</a><a href="about.html">About</a><a class="me" hidden href="profile.html">Profile</a><a class="adm" hidden href="admin.html">Admin</a><a id="auth" href="login.html">Login</a></div></nav>
+<main class="stage">
+<div class="box">
+ <div class="tank" id="tank">
+  <h1 id="title">Welcome</h1>
+ </div>
+ <form id="login" data-mode="login">
+  <div class="tabs" role="group" aria-label="Log in or sign up">
+   <button type="button" data-mode="login" aria-pressed="true">Login</button>
+   <button type="button" data-mode="signup" aria-pressed="false">Sign up</button>
+  </div>
+  <label>Email<input type="email" name="email" required autocomplete="email" placeholder="you@example.com"></label>
+  <label>Password<input type="password" name="password" required minlength="6" autocomplete="current-password" placeholder="At least 6 characters"></label>
+  <label id="again" hidden>Confirm password<input type="password" name="confirm" disabled required minlength="6" autocomplete="new-password"></label>
+  <label class="show"><input type="checkbox" id="show"> Show password</label>
+  <button class="btn go" id="go">Login</button>
+  <div class="or">or</div>
+  <button type="button" class="google" id="google">Continue with Google</button>
+  <p><button type="button" id="reset" class="link">Forgot password?</button></p>
+  <p id="msg" role="status"></p>
+ </form>
+</div>
+</main>
+<footer>Saaf Pakistan · Demo. Reports and photos are visible to people using the site. Don't include home addresses or photos showing faces.</footer>
+
+<script type="module" src="script.js"></script>
+</body>
+</html>

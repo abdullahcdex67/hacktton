@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home | Saaf Pakistan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><div><b>Saaf Pakistan</b><a href="index.html" aria-current=page>Home</a><a href="report.html">Report</a><a href="masle.html">Issues</a><a href="hifazat.html">Safety</a><a href="about.html">About</a><a class="me" hidden href="profile.html">Profile</a><a class="adm" hidden href="admin.html">Admin</a><a id="auth" href="login.html">Login</a></div></nav>
+<header class="hero">
+ <h1>Keep Pakistan saaf.</h1>
+ <div class="ring" id="ring" aria-hidden="true"></div>
+ <div class="wrap intro">
+  <div>
+   <p>Water in your street? Report standing water, a blocked sewer, a broken pipe or an open manhole, and let your neighbourhood know.</p>
+   <div class="actions-row"><a class="btn" href="report.html"><span class="dot"></span>Report a problem</a><a class="btn ghost" href="masle.html">See issues</a></div>
+   <a class="help" href="hifazat.html">Rain safety and emergency numbers</a>
+  </div>
+  <div id="home-stats" class="stats" aria-live="polite"></div>
+ </div>
+</header>
+
+<main class="wrap">
+<section><h2>How does it work?</h2>
+<ol class="steps"><li class="card"><h3>Create account</h3><p>Log in with email or Google in a few seconds.</p></li><li class="card"><h3>Report a problem</h3><p>Add the area, street, details and a photo.</p></li><li class="card"><h3>Add your support</h3><p>Facing the same problem? Press "I have this problem too".</p></li><li class="card"><h3>Track the status</h3><p>Reported, in progress or resolved.</p></li></ol></section>
+<section><p class="warn"><b>In case of electric shock, drowning or injury, call immediately:</b> <a href="tel:1122">1122</a></p></section>
+</main>
+<footer>Saaf Pakistan · Demo. Reports and photos are visible to people using the site. Don't include home addresses or photos showing faces.</footer>
+
+<script src="ring.js"></script>
+<script type="module" src="script.js"></script>
+</body>
+</html>
