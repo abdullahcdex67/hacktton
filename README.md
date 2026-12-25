@@ -98,7 +98,15 @@ Project Repository: [hacktton](https://github.com/abdullahcdex67/hacktton)
 
 Please refer to the repository's license file for usage and distribution terms.
 
----
+---## 🏆 Hackathon Project
+
+**Saaf Karachi** is developed as a project for the **Smith Hackathon**.
+
+The project focuses on using technology and innovation to address real-world cleanliness and waste management challenges in Karachi.
+
+Our goal is to create a meaningful digital solution that encourages community participation and contributes to a cleaner city.
+
+
 
 <p align="center">
   **Made with ❤️ for a Cleaner Karachi**
